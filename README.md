@@ -47,10 +47,7 @@ I'm a frontend developer and the founder of **MI Studio**, focused on turning co
       White-hat cybersecurity AI assistant with a Flask backend streaming responses from a local LLM. Clean, minimal chat interface built for focus.
     </td>
     <td width="50%">
-      <h3>🏦 ДомБанк</h3>
-      Gamified chore-tracking app with a Kaspi.kz-inspired aesthetic — turning household tasks into a rewarding, bank-like experience.
-    </td>
-  </tr>
+      
 </table>
 
 <br>
