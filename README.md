@@ -42,12 +42,11 @@ I'm a frontend developer and the founder of **MI Studio**, focused on turning co
 
 <table>
   <tr>
-    <td width="50%">
+    <td width="100%">
       <h3>🛡️ AEGIS</h3>
       White-hat cybersecurity AI assistant with a Flask backend streaming responses from a local LLM. Clean, minimal chat interface built for focus.
     </td>
-    <td width="50%">
-      
+  </tr>
 </table>
 
 <br>
