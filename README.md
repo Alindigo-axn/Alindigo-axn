@@ -10,9 +10,9 @@
 
 ## 🧭 About Me
 
-I'm a frontend developer and the founder of **MI Studio**, focused on turning complex ideas into fast, functional web products. I like working across the whole stack — from pixel-perfect React interfaces to Python-based backends and a bit of security tinkering on the side.
+I'm a frontend developer and the founder of **MI Studio**, focused on turning complex ideas into fast, functional web products. I like working across the whole stack - from pixel-perfect React interfaces to Python-based backends and a bit of security tinkering on the side.
 
-- 🔭 Currently building **AEGIS** — a white-hat cybersecurity AI assistant powered by a local LLM
+- 🔭 Currently building **AEGIS** - a white-hat cybersecurity AI assistant powered by a local LLM
 - 🌱 Learning ML Ops and diving deeper into applied security
 - 🎯 Preparing for university admissions abroad after this cycle
 - ⚡ Off-screen: sketching comics and chasing lap times in Gran Turismo
