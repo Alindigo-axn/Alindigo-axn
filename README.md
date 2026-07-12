@@ -64,12 +64,4 @@ I'm a frontend developer and the founder of **MI Studio**, focused on turning co
 <sub>Last updated: July 2026</sub>
 
 </div>
-<br>
 
-<div align="center">
-
-*"Turning complex ideas into functional, high-performance web solutions."*
-
-<sub>Last updated: July 2026</sub>
-
-</div>
