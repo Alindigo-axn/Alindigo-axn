@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi there, I'm Alikhan! 👋
+Frontend Developer | AI Enthusiast | Founder of AIM Studio
 
-<!--
-**Alindigo-axn/Alindigo-axn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am passionate about building modern, intelligent web solutions and diving deep into the world of Data and Cyber Security.
 
-Here are some ideas to get you started:
+🛠 Tech Stack & Interests
+Web Development: Crafting responsive and high-performance frontend interfaces.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+AI & Big Data: Exploring machine learning models and data-driven architectures.
+
+Cyber Security: Learning to build secure systems and protect digital assets.
+
+Business: Founder of AIM Studio — delivering turnkey applications and websites.
+
+🚀 What I'm working on
+🔭 Currently refining projects for AIM Studio.
+
+🌱 Deepening my knowledge in Cyber Security and AI engineering.
+
+👯 Always open to discussing potential collaborations or tech-focused ideas.
+
+💬 Let's Connect
+
+⚡ Fun fact: I enjoy racing simulators like Gran Turismo and have a passion for filmmaking and comic book art!
+
+«Building the future, one line of code at a time.»
