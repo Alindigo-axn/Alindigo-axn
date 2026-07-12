@@ -1,26 +1,47 @@
-Hi there, I'm Alikhan! 👋
-Frontend Developer | AI Enthusiast | Founder of AIM Studio
+<div align="center">
 
-I am passionate about building modern, intelligent web solutions and diving deep into the world of Data and Cyber Security.
+# Hello, I'm Alikhan! 👋
 
-🛠 Tech Stack & Interests
-Web Development: Crafting responsive and high-performance frontend interfaces.
+### Frontend Developer | AI Enthusiast | Founder of AIM Studio
 
-AI & Big Data: Exploring machine learning models and data-driven architectures.
+---
 
-Cyber Security: Learning to build secure systems and protect digital assets.
+<p align="center">
+  <img src="https://img.shields.io/badge/Frontend-React-blue?style=for-the-badge&logo=react">
+  <img src="https://img.shields.io/badge/AI-Data%20Science-purple?style=for-the-badge&logo=python">
+  <img src="https://img.shields.io/badge/Security-Cyber-red?style=for-the-badge&logo=securityscorecard">
+</p>
 
-Business: Founder of AIM Studio — delivering turnkey applications and websites.
+---
 
-🚀 What I'm working on
-🔭 Currently refining projects for AIM Studio.
+</div>
 
-🌱 Deepening my knowledge in Cyber Security and AI engineering.
+### 🚀 About Me
+I turn complex ideas into functional, high-performance web solutions. As the founder of **AIM Studio**, I specialize in building turnkey applications and websites that bridge the gap between creative design and intelligent data.
 
-👯 Always open to discussing potential collaborations or tech-focused ideas.
+| 🛠 Current Focus | 📈 Career Goals |
+| :--- | :--- |
+| **Frontend Development** | Master complex state management |
+| **AI & Big Data** | Build predictive analytical tools |
+| **Cyber Security** | Develop secure-by-design systems |
 
-💬 Let's Connect
+---
 
-⚡ Fun fact: I enjoy racing simulators like Gran Turismo and have a passion for filmmaking and comic book art!
+### ⚡ Quick Facts
+> *   **Founder:** AIM Studio 🏢
+> *   **Passion:** Racing simulators (Gran Turismo), Filmmaking & Comic Art 🏎️🎬
+> *   **Location:** Moving to Astana 📍
+> *   **Motto:** "Building the future, one line of code at a time."
 
-«Building the future, one line of code at a time.»
+---
+
+### 📊 GitHub Stats
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Alindigo-axn&show_icons=true&theme=radical&hide_border=true&count_private=true" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Let's connect and build something extraordinary!</sub>
+</div>
