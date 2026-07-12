@@ -36,7 +36,7 @@
 ---
 
 ### 🎨 Beyond the Code
-> *I’m a creator at heart. Whether it’s building a business at **AIM Studio**, sketching comics, or pushing limits in Gran Turismo, I treat everything as a project to be optimized.*
+> *I’m a creator at heart. Whether it’s building a business at **MI Studio**, sketching comics, or pushing limits in Gran Turismo, I treat everything as a project to be optimized.*
 
 ---
 
