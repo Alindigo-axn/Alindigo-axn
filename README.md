@@ -14,6 +14,16 @@
 
 <br>
 
+## 🌐 My Website
+
+<div align="center">
+
+### 👉 [alindigo-portfolio-v11.vercel.app](https://alindigo-portfolio-v11.vercel.app/)
+
+</div>
+
+<br>
+
 ## 🧭 About Me
 
 I'm an AI/ML engineering student at **QAIRU** in Astana, and I've been into this field for four years. I build **CRM platforms, landing pages, AI bots and education platforms**, and I have hands-on experience in **penetration testing**.
